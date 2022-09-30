@@ -1,8 +1,8 @@
-#potential themes
+# potential themes
 
 * Every 10 seconds
-
-** platform where the environment changes and that changes the mechanics, change the direction of platforms change the quality of the platform ( might break , they move , they are ice and slippery) environment changes , enemies change and player capabilities change. )
+ 
+ *platform where the environment changes and that changes the mechanics, change the direction of platforms change the quality of the platform ( might break , they move , they are ice and slippery) environment changes , enemies change and player capabilities change. )
 * Use it or lose it
 
 dont just, just dont 
