@@ -1,5 +1,6 @@
 #potential themes
 * Every 10 seconds
+- game idea
 * Use it or lose it
 * Parasite
 * Split
