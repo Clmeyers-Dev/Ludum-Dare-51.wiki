@@ -9,6 +9,16 @@
 * Enemy waves 
 * Power up 
 * flea event
+* Garlic slug
+* pretzel weapons
+* pac man orange
+* raw meat 
+* whole chicken 
+
+* higher you go more points
+* Screen scrolling
+* boss fight locks timer and locks scrolling
+
 # Main art
 * Wookie my dog as the character 
 * Bite animation 
